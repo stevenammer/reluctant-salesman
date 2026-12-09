@@ -1,0 +1,17 @@
+Dated Sales:
+
+In the real world of taking calls where most the time you speak with guests all day who claim that they either have 2000 vacations already planned this year or that they haven’t taken a vacation in 20 years, getting a guest who not only wants to travel, but actually have dates in mine can be an exhilarating experience. The second they mention it, you senses sharpen, your pulse quickens, and your tongue feels heavy. This is a sale for sure!
+
+In situations like this, it’s awful easy to get carried away. You want to get the dates from the guest and immediately check them. It’s not hard to picture you coming back to the phone, giving the guest the good news, and have them start spitting out their credit card number without even knowing what the package is. This is a dream. The real world works much differently.
+
+When confronted with a guest with dates in mind, caution is better part of valor. First off, take a deep breath and remind yourself that the path to a sale is long and arduous. Then, calmly let the guest know you’d be happy to check on their dates after you give them all the details. Next, pitch the package normally. Don’t skip any steps. Don’t rush. Don’t even assume that the location they mentioned is what they will ultimately buy. This package may not work for what they have planned. If that’s the case, it will certainly work for another trip as long as you don’t put all your eggs in one basket.
+
+Once you’ve pitched the entire package, including the price, continue to your close as normal. Act as if it slipped your mind that they mentioned dates. You can always check on the dates after they’ve given you the card if they bring it up again. If they’re on their way to being sold, they will certainly ask you at this point if the dates are available.
+
+Now it’s time to seal the deal: “Oh, that’s right, you did mention you had dates in mind. I’m sorry. What were those dates again? Okay, now I’m not sure if they’ll be available, but if I can get you those dates, which card would you like to use?”
+
+If they immediately say a card, great! Go check the dates. If they start asking buying questions, answer them calmly with short answers. Once they’re finished, ask them again, “If I can get those dates, which card will you be using for the $199?.” If they attempt to tell you they won’t be using any card unless you check the dates first, stay strong. Let them know you’ll be happy to check their dates, but you need to know that if the dates are available, they will purchase the package on the call. No guest should receive dates without a credit card commitment. If in this process, they throw up an objection, go through the RIO process. Instead of closing at the end, once again ask them for a credit card commitment if the dates are available.
+
+Once you’ve gotten a commitment, gather all the information. You should have a Dated Sales Form. On it, write the credit card they’ll be using, their check in date, the number of nights, and party size. Your leader will need all of this to check the dates for you. Be careful not to give the impression that you’ll be able to let the guest know where they’ll be staying at because this is not always the case. You want the dates to seem scarce to create real urgency.
+
+If the dates are available, get on the phone and confidently ask for the card. If they are not, you should have alternate dates to offer. Don’t back down. Worst case scenario, you can sell them for a different time.

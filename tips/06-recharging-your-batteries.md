@@ -1,0 +1,13 @@
+Recharging Your Batteries:
+
+At the suggestion of [agent], I’ve decided to dedicate this week’s sales tip to something you can only do outside of work. Call center life can be exhausting and, without a break, you won’t even be able to use any of these sales tips effectively. It’s so important in this line of work to come in will a full energy bar every day. If you’ve noticed you’re running on fumes lately, you should consider some of the following.
+
+The first tip should be obvious, but for people who live off commission checks, it’s usually the last option. You sell vacations for a living. Why on Earth would you neglect that portion of your life? Take a vacation!
+
+I’m sure you’ve all have had a guest on the line that says they don’t need a vacation. They claim they like to work. Vacationing is just not a part of their life. Think about how you rebutted them: “You work that hard? Even more of a reason to take this! Out of everyone I’ve talked to today, you deserve this. You need a break.” “Vacationing actually has been proven in studies to improve your health and make you more effective at work.” “If not for yourself, do it for your family. They’ll be grateful for the time you spend with them and, who knows, you might even have a good time too!” “We all get a couple nights off a year/week.” “Just having this in your back pocket and having something to look forward to will make things much easier.”
+
+Now turn those rebuttals back on yourself. You all work too hard. You all need to take a break. (If you have any doubts, consider how many times you’ve called out “sick” this year.) You all get a couple of days off a week. Your loved ones all desperately want some time with you when you haven’t been rejected by dozens of people the day before. Every time an agent comes back from vacation, they crush it. And truly, just planning a vacation has its benefits. It’s much easier to come in every day and grind when you can see the finish line.
+
+Of course, for those that sell vacations for a living, there are some added benefits. Firstly, you will no longer be a hypocrite. The next time you sound incredulous about someone not wanting to travel, it’ll be believable. The next time you expound on the relief traveling provides, there’ll be some darn conviction in your voice!
+
+Still have doubts? Consider it an investment in your career. We live in a wonderful age where you can gain all the product knowledge you could possibly want with a simple google search, but there’s still no substitute for the real thing. Go to some of the destinations we sell. Do some of the things you suggest to these guests. Painting the picture is a heck of a lot easier when you’ve

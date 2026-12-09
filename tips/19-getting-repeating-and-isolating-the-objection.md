@@ -1,0 +1,11 @@
+**Getting, Repeating, and Isolating the Objection:**
+
+We’ve all been there. You do a flawless pitch, the guest eats it all up, you’re sure you’re going to get the sale, and then… the guest is shocked they must pay for it today and tells you they’ll have to wait. Frustrating, right? You feel like you’re so close, so you go straight into a generic box-in only to have the guest decline the offer without ever giving you a real reason. Now you don’t have the sale and you’re left reeling as another call comes in.
+
+You should expect this and be prepared. As soon as a guest says no to the package, you have a process to fall back on. Use it! The first step is to get an objection if the guest hasn’t volunteered one, a simple “What’s holding you back?” or “What’s your main concern?” will suffice.
+
+Now you have an objection. It’s tempting to skip the next step, but it’s so important. You must repeat back the objection to the guest. This is different from isolating and should be done in different steps. By repeating back the objection in your guest’s own words, you not only get clarity on what you’re trying to overcome, but if done correctly, the guest should almost feel silly for raising the objection in the first place. Example: “So what you’re saying is… is that correct?” If the guest then rephrases it, repeat their new words back to them. You want clarity here.
+
+Now you have an objection that has been clarified by the guest. You’re an excellent salesperson; you could certainly overcome it now, but what if they were to bring up another one right afterward? That’d be devastating. You must isolate the objection! A simple “Is that your only concern?” will do the trick. Do not turn this into a tie-down. You’re not trying to get a yes here. You want to sniff out other objections if there are any.
+
+If they give you another objection, it’s tempting to move on anyway, but you’re shooting yourself in the foot. Go all the way back to the repeat step. Repeat both objections and again and ask the guest if you’re understanding them correctly. If you are, go ahead and isolate both objections: “Now, are those your only concerns?” It seems redundant, but a close is only as good as a box-in, and a box-in is only as good as a set up. Congratulations! You may now box-in the guest and close the deal with no fear of new objections!
