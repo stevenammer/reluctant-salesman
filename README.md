@@ -1,5 +1,7 @@
 # Reluctant Salesman
 
+New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: why I wrote this, what's in it, and what's my own account.
+
 I wrote the first training tips because I kept hearing the same problems on calls. Eventually I had enough material to coach from, hand to another supervisor, and build into a course.
 
 ## Sales and floor coaching
@@ -77,3 +79,7 @@ Everything below is what I wrote at Bluegreen in 2017 and 2018, before I used AI
 - [Closing](tips/29-closing.md)
 - [Callbacks](tips/30-callbacks.md)
 - [How to Set Up a Proper TO](tips/31-how-to-set-up-a-proper-to.md)
+
+## More of my work
+
+This is one of ten public projects. The [field guide to my profile](https://github.com/stevenammer/stevenammer/blob/main/FIELD_GUIDE.md) shows how they fit together.
